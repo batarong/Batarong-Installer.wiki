@@ -7,6 +7,6 @@ I didn't do any testing on this so this is just winging it and the way it should
 3. Hostname "BatarongPC"
 4. Nothing but terminal and standerd tools
 5. Manually install KDE
-6. Steam installer not installed just installer
+6. Steam installer not installed just installer    
 aaaand this is where my knowledge stops sooo bye 
 
