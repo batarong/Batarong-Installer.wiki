@@ -4,9 +4,8 @@ Remind me if Batarong os is working but currently everything is in shambles sooo
 I didn't do any testing on this so this is just winging it and the way it should go is you make the OS ISO with these options in the setup.
 1. Download the KDE Plasma version of Debian.
 2. Rename correctly (Release: "stable", "beta" or "nightly" and Volume ID is "BatarongOS")
- 
-**_WARNING_**: **It is important that you run the below command in the Cubic virtual environment (especially on Debian based distros that don't use Debian repositories)**
-
+> [!WARNING]
+> It is important that you run the below command in the Cubic virtual environment (especially on Debian based distros that don't use Debian repositories)
 3. Run the installer: ```curl https://batarong.github.io/install.sh | sudo bash```  
 4. Select the defaults until the end.
 5. You're done.
