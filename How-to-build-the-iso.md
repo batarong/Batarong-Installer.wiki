@@ -6,7 +6,8 @@ I didn't do any testing on this so this is just winging it and the way it should
 2. Rename correctly (Release: "stable", "beta" or "nightly" and Volume ID is "BatarongOS")
 > [!WARNING]
 > It is important that you run the below command in the Cubic virtual environment (especially on Debian based distros that don't use Debian repositories)
-3. Run the installer: ```curl https://batarong.github.io/install.sh | sudo bash```  
-4. Select the defaults until the end.
-5. You're done.
+3. Download the installer: ```sudo wget https://batarong.github.io/install.sh```  
+4. Run the installer
+5. Select the defaults until the end.
+6. You're done.
 
