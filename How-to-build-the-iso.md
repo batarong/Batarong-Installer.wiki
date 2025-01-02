@@ -1,13 +1,12 @@
-## the bad bit
-Remind me if Batarong os is working but currently everything is in shambles sooo yeah also half of this is manual work I'm sorry for anyone taking up the project for a fork in the future you will have to rewrite half of this but it at least gets it to work - Nile 
-## The maybe way
-I didn't do any testing on this so this is just winging it and the way it should go is you make the OS ISO with these options in the setup.
+## The way to build it!
+The simple method to build the iso
 1. Download the KDE Plasma version of Debian.
-2. Rename correctly (Release: "stable", "beta" or "nightly" and Volume ID is "BatarongOS")
+2. Download and install [cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Install-Cubic)
 > [!WARNING]
-> It is important that you run the below command in the Cubic virtual environment (especially on Debian based distros that don't use Debian repositories)
-3. Download the installer: ```sudo wget https://batarong.github.io/install.sh```  
-4. Run the installer
-5. Select the defaults until the end.
-6. You're done.
+> You must do all things below in the cubic iso builder
+3. Rename correctly (Release: "stable", "beta" or "nightly" and Volume ID is "BatarongOS")
+4. Download the installer: ```sudo wget https://batarong.github.io/install.sh```  
+5. Run the installer: ```bash install.sh```
+6. Select the defaults until the end.
+7. You're done.
 
