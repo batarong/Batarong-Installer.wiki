@@ -5,8 +5,7 @@ The simple method to build the iso
 > [!WARNING]
 > You must do all things below in the cubic iso builder
 3. Rename correctly (Release: "stable", "beta" or "nightly" and Volume ID is "BatarongOS")
-4. Download the installer: ```sudo wget https://batarong.github.io/install.sh```  
-5. Run the installer: ```bash install.sh```
+4. Download and run the installer: ```curl https://batarong.github.io/install.sh | sudo bash``` (or ```curl https://batarong.github.io/proprietary-nvidia-install.sh | sudo bash``` for users with nVidia GPUS who want proprietary drivers (i don't know if it works))  
 6. Select the defaults until the end.
 7. You're done.
 
